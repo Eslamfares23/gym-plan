@@ -1,0 +1,35 @@
+name: Build timer media
+
+on:
+  push:
+    paths:
+      - tools/make_media.py
+      - .github/workflows/media.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  media:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Pillow
+        run: pip install pillow
+      - name: Build timer.mp3 and timer.mp4
+        run: python tools/make_media.py
+      - name: Commit the media files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add timer.mp3 timer.mp4
+          if git diff --cached --quiet; then
+            echo "no changes to commit"
+          else
+            git commit -m "Generate timer audio and video"
+            git push
+          fi
