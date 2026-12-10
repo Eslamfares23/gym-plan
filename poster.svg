@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" height="480" role="img">
+  <title>مؤقت البلانك ٣٠ ثانية</title>
+  <defs>
+    <radialGradient id="pbg" cx="50%" cy="45%" r="70%">
+      <stop offset="0" stop-color="#1b2231"/>
+      <stop offset="1" stop-color="#0b0d11"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="480" height="480" fill="url(#pbg)"/>
+
+  <text x="240" y="66" text-anchor="middle" font-family="Cairo, Segoe UI, Tahoma, sans-serif" font-size="20" fill="#98a4b4">مؤقت البلانك</text>
+
+  <circle cx="240" cy="250" r="140" fill="none" stroke="#252d3a" stroke-width="16"/>
+  <circle cx="240" cy="250" r="140" fill="none" stroke="#c6f24e" stroke-width="16"
+          stroke-linecap="round" stroke-dasharray="880 880" stroke-dashoffset="0"
+          transform="rotate(-90 240 250)"/>
+
+  <text x="240" y="272" text-anchor="middle" font-family="Cairo, Segoe UI, Tahoma, sans-serif" font-size="112" font-weight="800" fill="#eef2f7">٣٠</text>
+  <text x="240" y="316" text-anchor="middle" font-family="Cairo, Segoe UI, Tahoma, sans-serif" font-size="22" fill="#c6f24e">ثانية</text>
+
+  <text x="240" y="432" text-anchor="middle" font-family="Cairo, Segoe UI, Tahoma, sans-serif" font-size="16" fill="#98a4b4">اضغط تشغيل وابدأ</text>
+</svg>
