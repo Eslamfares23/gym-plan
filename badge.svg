@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 140" width="360" height="140" role="img">
+  <title>توصية منظمة الصحة العالمية</title>
+  <rect width="360" height="140" rx="14" fill="#161a21"/>
+  <rect x="0" y="0" width="6" height="140" rx="3" fill="#c6f24e"/>
+  <text x="330" y="56" text-anchor="end" font-family="Cairo, Segoe UI, Tahoma, sans-serif" font-size="34" font-weight="800" fill="#eef2f7">١٥٠ دقيقة</text>
+  <text x="330" y="86" text-anchor="end" font-family="Cairo, Segoe UI, Tahoma, sans-serif" font-size="16" fill="#c6f24e">حركة في الأسبوع</text>
+  <text x="330" y="112" text-anchor="end" font-family="Cairo, Segoe UI, Tahoma, sans-serif" font-size="13" fill="#98a4b4">توصية منظمة الصحة العالمية (WHO)</text>
+  <text x="330" y="30" text-anchor="end" font-family="Cairo, Segoe UI, Tahoma, sans-serif" font-size="12" fill="#98a4b4">افتح التفاصيل</text>
+  <path d="M22 70 L40 70 M32 60 L40 70 L32 80" fill="none" stroke="#c6f24e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
