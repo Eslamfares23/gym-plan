@@ -35,5 +35,6 @@ jobs:
             echo "no changes to commit"
           else
             git commit -m "Generate timer audio and video"
+            git pull --rebase origin main
             git push
           fi
