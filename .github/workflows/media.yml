@@ -18,8 +18,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Install Pillow
-        run: pip install pillow
+      - name: Install media tools
+        run: |
+          python -m pip install Pillow imageio-ffmpeg
+          mkdir -p "$RUNNER_TEMP/media-bin"
+          ln -s "$(python -c 'import imageio_ffmpeg; print(imageio_ffmpeg.get_ffmpeg_exe())')" "$RUNNER_TEMP/media-bin/ffmpeg"
+          echo "$RUNNER_TEMP/media-bin" >> "$GITHUB_PATH"
       - name: Build timer.mp3 and timer.mp4
         run: python tools/make_media.py
       - name: Commit the media files
